@@ -14,7 +14,7 @@
     "eval": "node scripts/eval.js",
     "index:rubric": "node scripts/index-rubric.js"
   },
-  "author": "哲玄",
+  "author": "李成",
   "license": "ISC",
   "devDependencies": {
     "@types/node": "^22",

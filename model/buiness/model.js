@@ -38,7 +38,7 @@ module.exports = {
             },
             createFormOption: {
               comType: 'input',
-              default: '哲玄新课程',
+              default: '李成项目',
             },
             editFormOption: {
               comType: 'input'
