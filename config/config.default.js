@@ -1,5 +1,5 @@
 module.exports = {
-	name: 'elpis-demo',
+	name: 'lcel-expend',
   jwtSecreKey: 'b87e4ac8215ca7283f5f8a82452d7e6a',
   // 数据库配置
   db: {

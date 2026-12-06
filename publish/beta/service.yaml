@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: ed-beta
-  namespace: elpis-demo-beta
+  namespace: lcel-expend-beta
 spec:
   ports:
     - port: 8081

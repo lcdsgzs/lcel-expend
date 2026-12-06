@@ -4,7 +4,7 @@ metadata:
   labels:
     app: ed-beta
   name: ed-beta-deployment
-  namespace: elpis-demo-beta
+  namespace: lcel-expend-beta
 spec:
   replicas: 1
   selector:
@@ -16,7 +16,7 @@ spec:
         app: ed-beta-pod
     spec:
       containers:
-        - image: 'zhexuanqianduan-docker.pkg.coding.net/elpis/elpis-demo-007/elpis-demo-image-beta'
+        - image: 'zhexuanqianduan-docker.pkg.coding.net/elpis/lcel-expend-007/lcel-expend-image-beta'
           name: ed-beta-container
           ports:
             - containerPort: 8081

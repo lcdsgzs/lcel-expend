@@ -1,4 +1,4 @@
-# elpis-demo
+# lcel-expend
 
 基于 [@licheng99/lcel-framework](https://www.npmjs.com/package/@licheng99/lcel-framework) 的示例业务项目。
 
@@ -26,7 +26,7 @@ npm install
 npm link
 
 # 回到本项目
-cd /path/to/elpis-demo
+cd /path/to/lcel-expend
 npm link @licheng99/lcel-framework
 ```
 

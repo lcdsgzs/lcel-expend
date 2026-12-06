@@ -1,3 +1,3 @@
 module.exports = {
-	name: 'elpis-demo-prod'
+	name: 'lcel-expend-prod'
 }

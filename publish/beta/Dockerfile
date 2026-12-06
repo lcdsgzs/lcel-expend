@@ -2,13 +2,13 @@
 From node:18
 
 # 创建工作目录
-RUN mkdir -p /app/elpis-demo
+RUN mkdir -p /app/lcel-expend
 
 # 进入工作目录
-WORKDIR /app/elpis-demo
+WORKDIR /app/lcel-expend
 
 # 复制代码内容到工作目录
-COPY . /app/elpis-demo
+COPY . /app/lcel-expend
 
 # 设置环境变量
 ENV TimeZone=Asia/Shanghai
