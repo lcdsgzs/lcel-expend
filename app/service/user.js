@@ -2,7 +2,7 @@ module.exports = (app) => {
   const moment = require('moment');
   const { v4: uuidv4 } = require('uuid');
   const generator = require('generate-password');
-  const BaseService = require('@fsiaonma/elpis').Service.Base(app);
+  const BaseService = require('@licheng99/lcel-framework').Service.Base(app);
   return class UserService extends BaseService {
     async create({
       username,

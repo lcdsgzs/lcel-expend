@@ -1,6 +1,6 @@
 const {
 	serverStart
-} = require('@fsiaonma/elpis');  
+} = require('@licheng99/lcel-framework');  
 
 // 启动 elpis 服务
 const app = serverStart({

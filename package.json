@@ -4,19 +4,19 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "_ENV='local' nodemon ./server.js",
-    "beta": "_ENV='beta' PORT=8081 node ./server.js",
-    "prod": "_ENV='production' node ./server.js",
-    "build:dev": "_ENV='local' node --max_old_space_size=4096 ./build.js",
-    "build:prod": "_ENV='production' node ./build.js"
+    "dev": "set \"_ENV=local\"&& nodemon ./server.js",
+    "beta": "set \"_ENV=beta\"&& set \"PORT=8081\"&& node ./server.js",
+    "prod": "set \"_ENV=production\"&& node ./server.js",
+    "build:dev": "set \"_ENV=local\"&& node --max-old-space-size=4096 ./build.js",
+    "build:prod": "set \"_ENV=production\"&& node ./build.js"
   },
-  "author": "哲玄",
+  "author": "lc",
   "license": "ISC",
   "devDependencies": {
     "nodemon": "^3.1.9"
   },
   "dependencies": {
-    "@fsiaonma/elpis": "^1.0.5",
+    "@licheng99/lcel-framework": "^1.0.5",
     "element-plus": "^2.9.5",
     "generate-password": "^1.7.1",
     "jsonwebtoken": "^9.0.2",

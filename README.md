@@ -1,6 +1,6 @@
 # elpis-demo
 
-基于 [@fsiaonma/elpis](https://www.npmjs.com/package/@fsiaonma/elpis) 的示例业务项目。
+基于 [@licheng99/lcel-framework](https://www.npmjs.com/package/@licheng99/lcel-framework) 的示例业务项目。
 
 ## 环境要求
 
@@ -17,7 +17,7 @@ npm install
 
 ### 2. 链接本地 elpis（可选）
 
-仅在**同时开发 elpis 框架源码**时需要；只用 npm 上的 `@fsiaonma/elpis` 可跳过本步。
+仅在**同时开发 elpis 框架源码**时需要；只用 npm 上的 `@licheng99/lcel-framework` 可跳过本步。
 
 ```bash
 # 在 elpis 仓库根目录
@@ -27,10 +27,10 @@ npm link
 
 # 回到本项目
 cd /path/to/elpis-demo
-npm link @fsiaonma/elpis
+npm link @licheng99/lcel-framework
 ```
 
-恢复使用 npm 包时：`npm unlink @fsiaonma/elpis && npm install`。
+恢复使用 npm 包时：`npm unlink @licheng99/lcel-framework && npm install`。
 
 ### 3. 配置 `config/config.local.js`
 

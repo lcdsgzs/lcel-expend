@@ -1,6 +1,6 @@
 module.exports = (app) => {
   const moment = require('moment');
-  const BaseController = require('@fsiaonma/elpis').Controller.Base(app);
+  const BaseController = require('@licheng99/lcel-framework').Controller.Base(app);
   return class UserController extends BaseController {
     async create(ctx) {
       const {

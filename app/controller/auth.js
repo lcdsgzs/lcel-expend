@@ -1,6 +1,6 @@
 module.exports = (app) => {
   const jwt = require('jsonwebtoken');
-  const BaseController = require('@fsiaonma/elpis').Controller.Base(app);
+  const BaseController = require('@licheng99/lcel-framework').Controller.Base(app);
   return class AuthController extends BaseController {
     async login(ctx) {
       const { username, password } = ctx.request.body;
