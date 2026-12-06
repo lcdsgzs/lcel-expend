@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common';
-import { RagModule } from '@fsiaonma/elpis/nest';
+import { RagModule } from '@licheng99/lcel-framework/nest';
 import { EvalController } from './eval.controller';
 import { EvalService } from './eval.service';
 

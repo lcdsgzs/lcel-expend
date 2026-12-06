@@ -1,6 +1,6 @@
 import { createRequire } from 'module';
 import * as path from 'path';
-import type { Step } from '@fsiaonma/elpis/nest';
+import type { Step } from '@licheng99/lcel-framework/nest';
 import { readResume } from './analysis-session';
 
 const localRequire = createRequire(__filename);

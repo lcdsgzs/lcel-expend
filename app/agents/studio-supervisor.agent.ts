@@ -1,4 +1,4 @@
-import type { AgentDefinition } from '@fsiaonma/elpis';
+import type { AgentDefinition } from '@licheng99/lcel-framework';
 
 // 这是队长本人：只会派人，不会自己读简历、判级或算分。先派谁、后派谁，写在旁边那份 prompt 里。
 const agent: AgentDefinition = {

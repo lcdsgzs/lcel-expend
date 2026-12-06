@@ -8,7 +8,7 @@ import {
   Query,
   Req,
 } from '@nestjs/common';
-import { BaseController } from '@fsiaonma/elpis/nest';
+import { BaseController } from '@licheng99/lcel-framework/nest';
 import { Request } from 'express';
 import { CreateProductDto } from './dto/create-product.dto';
 import { GetProductDto } from './dto/get-product.dto';

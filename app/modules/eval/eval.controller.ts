@@ -3,7 +3,7 @@ import {
   BaseController,
   ConfigService,
   RetrieverService,
-} from '@fsiaonma/elpis/nest';
+} from '@licheng99/lcel-framework/nest';
 import * as path from 'path';
 import { EvalService } from './eval.service';
 

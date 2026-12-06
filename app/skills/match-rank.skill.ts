@@ -1,6 +1,6 @@
 import * as fs from 'fs';
 import * as path from 'path';
-import type { SkillContext, SkillDefinition } from '@fsiaonma/elpis';
+import type { SkillContext, SkillDefinition } from '@licheng99/lcel-framework';
 import { readResume, readTools } from '../modules/resume/analysis-session';
 
 type ScoreDetail = {

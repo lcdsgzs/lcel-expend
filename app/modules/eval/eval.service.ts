@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { ConfigService } from '@fsiaonma/elpis/nest';
+import { ConfigService } from '@licheng99/lcel-framework/nest';
 import * as fs from 'fs';
 import * as path from 'path';
 

@@ -1,8 +1,8 @@
 import { createRequire } from 'module';
 import { dirname, join } from 'path';
-import type { AgentStreamEvent, RunResult } from '@fsiaonma/elpis/nest';
+import type { AgentStreamEvent, RunResult } from '@licheng99/lcel-framework/nest';
 
-const nestEntry = require.resolve('@fsiaonma/elpis/nest');
+const nestEntry = require.resolve('@licheng99/lcel-framework/nest');
 const elpisRoot = dirname(nestEntry);
 const elpisRequire = createRequire(nestEntry);
 

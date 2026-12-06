@@ -1,6 +1,6 @@
-# elpis-demo
+# lcel-expend
 
-基于 [@fsiaonma/elpis](https://www.npmjs.com/package/@fsiaonma/elpis) 的示例业务项目：Vue 管理端 + Nest 风格 TypeScript 模块，并包含 Agent / Skill / RAG / Eval 与 **Resume Studio**（简历分析实验室）等能力。
+基于 [@licheng99/lcel-framework](https://www.npmjs.com/package/@licheng99/lcel-framework) 的示例业务项目：Vue 管理端 + Nest 风格 TypeScript 模块，并包含 Agent / Skill / RAG / Eval 与 **Resume Studio**（简历分析实验室）等能力。
 
 ## 环境要求
 
@@ -8,7 +8,7 @@
 
 - **Node.js** 22.x（建议 22.22.0）
 - **MySQL**（库 `zteam` 等，见 `config/config.default.js` → `db`；可用 `config/config.local.js` 覆盖）
-- **elpis 源码**：与本项目**同级**的 `../elpis`（`tsconfig.json` 的 `paths` 指向其中的 Nest 依赖）
+- **elpis 源码**：与本项目**同级**的 `../lcel-framework`（`tsconfig.json` 的 `paths` 指向其中的 Nest 依赖）
 
 ### 按功能选装
 
@@ -36,7 +36,7 @@ Resume 全链路 MCP 依赖：
 ```text
 ~/dy-workspace/
 ├── elpis/
-└── elpis-demo/
+└── lcel-expend/
 ```
 
 ## 启动步骤
@@ -50,16 +50,16 @@ npm install
 ### 2. 准备并链接 elpis
 
 ```bash
-cd ../elpis          # 例如 ~/dy-workspace/elpis
+cd ../lcel-framework          # 例如 ~/dy-workspace/elpis
 npm install
 npm run build
 npm link
 
-cd ../elpis-demo
-npm link @fsiaonma/elpis
+cd ../lcel-expend
+npm link @licheng99/lcel-framework
 ```
 
-恢复 npm 包：`npm unlink @fsiaonma/elpis && npm install`（`tsc` 仍依赖 `../elpis/node_modules` 中的 Nest 包路径）。
+恢复 npm 包：`npm unlink @licheng99/lcel-framework && npm install`（`tsc` 仍依赖 `../lcel-framework/node_modules` 中的 Nest 包路径）。
 
 ### 3. 配置 `config/config.local.js`
 
@@ -190,4 +190,4 @@ module.exports = {
 - `data/trace/*.json`、`data/memory/*.json`、`data/vector/*`（保留 `.gitkeep`）
 - `data/resumes/`（上传简历落盘目录）
 
-从 `~/dy-workspace/elpis-demo` 同步到本仓库时，同样不会复制上述运行时/依赖目录；同步后在本目录执行 `npm install` 并按上文链接 elpis、配置 `config.local.js`。
+从 `~/dy-workspace/lcel-expend` 同步到本仓库时，同样不会复制上述运行时/依赖目录；同步后在本目录执行 `npm install` 并按上文链接 elpis、配置 `config.local.js`。

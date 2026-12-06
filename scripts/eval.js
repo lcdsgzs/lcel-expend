@@ -3,7 +3,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { runAssertions } = require('@fsiaonma/elpis/nest');
+const { runAssertions } = require('@licheng99/lcel-framework/nest');
 const { buildSignHeaders } = require('./sign-headers');
 
 const config = require('../config/config.default.js');

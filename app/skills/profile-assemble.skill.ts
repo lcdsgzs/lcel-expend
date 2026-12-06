@@ -1,4 +1,4 @@
-import type { SkillDefinition, SkillContext } from '@fsiaonma/elpis';
+import type { SkillDefinition, SkillContext } from '@licheng99/lcel-framework';
 
 const DIMENSIONS = [
   '技术深度',

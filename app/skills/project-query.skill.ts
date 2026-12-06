@@ -1,17 +1,17 @@
-import type { SkillContext, SkillDefinition } from '@fsiaonma/elpis';
+import type { SkillContext, SkillDefinition } from '@licheng99/lcel-framework';
 import { createRequire } from 'module';
 import * as path from 'path';
 
 const runtimeRequire = createRequire(__filename);
 const { ProjectService } = runtimeRequire(
-  path.resolve(process.cwd(), 'node_modules/@fsiaonma/elpis/dist/modules/project/project.service'),
+  path.resolve(process.cwd(), 'node_modules/@licheng99/lcel-framework/dist/modules/project/project.service'),
 ) as {
   ProjectService: new (modelService: unknown) => {
     get: (projKey: string) => Record<string, unknown> | undefined;
   };
 };
 const { ModelService } = runtimeRequire(
-  path.resolve(process.cwd(), 'node_modules/@fsiaonma/elpis/dist/modules/project/model.service'),
+  path.resolve(process.cwd(), 'node_modules/@licheng99/lcel-framework/dist/modules/project/model.service'),
 ) as { ModelService: new () => unknown };
 
 type ProjectQueryInput = {

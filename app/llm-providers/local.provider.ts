@@ -1,4 +1,4 @@
-import type { LlmChatOptions, LlmMessage, LlmProvider } from '@fsiaonma/elpis';
+import type { LlmChatOptions, LlmMessage, LlmProvider } from '@licheng99/lcel-framework';
 
 const LOCAL_REPLY = '[local] 内网自部署模型返回';
 

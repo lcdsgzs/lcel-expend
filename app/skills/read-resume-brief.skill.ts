@@ -1,4 +1,4 @@
-import type { SkillContext, SkillDefinition } from '@fsiaonma/elpis';
+import type { SkillContext, SkillDefinition } from '@licheng99/lcel-framework';
 import { readResume, resolveResumeId } from '../modules/resume/analysis-session';
 
 type ParsedResume = {

@@ -6,10 +6,10 @@
 
 - 文件名：`*.agent.ts`
 - 每个文件**默认导出**一个 `AgentDefinition` 对象
-- 类型从 `@fsiaonma/elpis` 引入：
+- 类型从 `@licheng99/lcel-framework` 引入：
 
 ```ts
-import type { AgentDefinition } from '@fsiaonma/elpis';
+import type { AgentDefinition } from '@licheng99/lcel-framework';
 ```
 
 - Agent 是纯声明：声明使用哪些 skill / tool、prompt 引用等，**不含执行逻辑**

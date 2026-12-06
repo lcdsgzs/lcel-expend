@@ -1,4 +1,4 @@
-import type { LlmChatOptions, LlmMessage, LlmProvider } from '@fsiaonma/elpis';
+import type { LlmChatOptions, LlmMessage, LlmProvider } from '@licheng99/lcel-framework';
 
 const MOCK_REPLY = '[mock] Mock provider offline reply';
 

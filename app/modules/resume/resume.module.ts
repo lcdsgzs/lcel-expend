@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common';
-import { ExtendModule } from '@fsiaonma/elpis/nest';
+import { ExtendModule } from '@licheng99/lcel-framework/nest';
 import {
   JobController,
   ProjResumeController,

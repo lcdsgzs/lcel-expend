@@ -10,7 +10,7 @@ import {
   UseInterceptors,
 } from '@nestjs/common';
 import { FileInterceptor } from '@nestjs/platform-express';
-import { BaseController } from '@fsiaonma/elpis/nest';
+import { BaseController } from '@licheng99/lcel-framework/nest';
 import { ResumeService, UploadedResumeFile } from './resume.service';
 
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
