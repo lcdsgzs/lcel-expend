@@ -27,7 +27,7 @@ module.exports = {
           product_name: {
             type: 'string',
             label: '商品名称',
-            maxLength: 10,
+            maxLength: 255,
             minLength: 3,
             tableOption: {
               width: 200
@@ -38,7 +38,7 @@ module.exports = {
             },
             createFormOption: {
               comType: 'input',
-              default: '哲玄新课程',
+              default: '请输入名称',
             },
             editFormOption: {
               comType: 'input'

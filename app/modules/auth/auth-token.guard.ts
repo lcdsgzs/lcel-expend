@@ -6,7 +6,7 @@ import {
   Injectable,
 } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import { ConfigService } from '@fsiaonma/elpis/nest';
+import { ConfigService } from '@licheng99/lcel-framework/nest';
 import { Request, Response } from 'express';
 import * as jwt from 'jsonwebtoken';
 import { IS_PUBLIC_KEY } from './public.decorator';

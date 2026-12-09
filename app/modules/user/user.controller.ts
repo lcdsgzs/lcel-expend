@@ -7,7 +7,7 @@ import {
   Put,
   Query,
 } from '@nestjs/common';
-import { BaseController } from '@fsiaonma/elpis/nest';
+import { BaseController } from '@licheng99/lcel-framework/nest';
 import moment from 'moment';
 import { CreateUserDto } from './dto/create-user.dto';
 import { DeleteUserDto } from './dto/delete-user.dto';

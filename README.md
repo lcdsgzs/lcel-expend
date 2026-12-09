@@ -1,6 +1,6 @@
 # elpis-demo
 
-基于 [@fsiaonma/elpis](https://www.npmjs.com/package/@fsiaonma/elpis) 的示例业务项目。后端 API 使用 `app/modules` 下的 Nest 风格 TypeScript 模块，编译产物在 `dist/modules`。
+基于 [@licheng99/lcel-framework](https://www.npmjs.com/package/@licheng99/lcel-framework) 的示例业务项目。后端 API 使用 `app/modules` 下的 Nest 风格 TypeScript 模块，编译产物在 `dist/modules`。
 
 ## 环境要求
 
@@ -9,7 +9,7 @@
 
 ## 目录约定（重要）
 
-`tsconfig.json` 里的 `paths` 指向**与本项目同级的 `elpis` 源码目录**（默认 `../elpis`），并依赖其中的 Nest 依赖与 `dist/nest-public`。推荐布局：
+`tsconfig.json` 里的 `paths` 指向**与本项目同级的 `elpis` 源码目录**（默认 `../lcel-framework`），并依赖其中的 Nest 依赖与 `dist/nest-public`。推荐布局：
 
 ```text
 workspace/
@@ -32,19 +32,19 @@ npm install
 本地开发需使用 elpis 源码（不仅 npm 包），并完成 Nest 侧构建：
 
 ```bash
-cd ../elpis          # 或 cd ~/dy-workspace/elpis
+cd ../lcel-framework          # 或 cd ~/dy-workspace/elpis
 npm install
 npm run build        # 生成 dist/nest-public 等，供 demo 的 tsc 解析
 
 npm link
 
-cd ../elpis-demo     # 回到本项目
-npm link @fsiaonma/elpis
+cd ../lcel-framework-demo     # 回到本项目
+npm link @licheng99/lcel-framework
 ```
 
-仅使用 registry 上的 `@fsiaonma/elpis`、且不编译 `app/modules` 时，仍须保证 `tsconfig` 中的 `../elpis` 路径有效，否则 `npm run build:modules` 会失败。
+仅使用 registry 上的 `@licheng99/lcel-framework`、且不编译 `app/modules` 时，仍须保证 `tsconfig` 中的 `../lcel-framework` 路径有效，否则 `npm run build:modules` 会失败。
 
-恢复 npm 包：`npm unlink @fsiaonma/elpis && npm install`。
+恢复 npm 包：`npm unlink @licheng99/lcel-framework && npm install`。
 
 ### 3. 配置 `config/config.local.js`
 

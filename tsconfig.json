@@ -11,20 +11,22 @@
     "strictNullChecks": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
+    // TypeScript 6 需要显式声明以兼容 node10 解析与 baseUrl
     "ignoreDeprecations": "6.0",
     "moduleResolution": "node",
+    "typeRoots": ["../lcel-framework/node_modules/@types"],
     "types": ["node"],
     "baseUrl": ".",
     "paths": {
-      "@nestjs/common": ["../elpis/node_modules/@nestjs/common"],
-      "@nestjs/core": ["../elpis/node_modules/@nestjs/core"],
-      "class-validator": ["../elpis/node_modules/class-validator"],
-      "class-transformer": ["../elpis/node_modules/class-transformer"],
-      "@fsiaonma/elpis/nest": ["../elpis/dist/nest-public"]
+      "@nestjs/common": ["../lcel-framework/node_modules/@nestjs/common"],
+      "@nestjs/core": ["../lcel-framework/node_modules/@nestjs/core"],
+      "class-validator": ["../lcel-framework/node_modules/class-validator"],
+      "class-transformer": ["../lcel-framework/node_modules/class-transformer"],
+      "@licheng99/lcel-framework/nest": ["../lcel-framework/dist/nest-public"]
     }
   },
   "include": [
     "app/modules/**/*.ts",
-    "node_modules/@fsiaonma/elpis/app/types/express.d.ts"
+    "node_modules/@licheng99/lcel-framework/app/types/express.d.ts"
   ]
 }

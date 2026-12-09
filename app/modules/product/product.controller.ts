@@ -8,7 +8,7 @@ import {
   Query,
   Req,
 } from '@nestjs/common';
-import { BaseController } from '@fsiaonma/elpis/nest';
+import { BaseController } from '@licheng99/lcel-framework/nest';
 import { Request } from 'express';
 import { CreateProductDto } from './dto/create-product.dto';
 import { GetProductDto } from './dto/get-product.dto';
@@ -27,13 +27,13 @@ export class ProductController extends BaseController {
 
   @Post()
   async create(@Body() dto: CreateProductDto, @Req() req: ProjRequest) {
-    const data = await this.productService.create(dto);
+    const data = await this.productService.create(req.projKey, dto);
     return this.success(data);
   }
 
   @Put()
-  async update(@Body() dto: UpdateProductDto) {
-    const data = await this.productService.update(dto);
+  async update(@Body() dto: UpdateProductDto, @Req() req: ProjRequest) {
+    const data = await this.productService.update(req.projKey, dto);
     return this.success(data);
   }
 
@@ -66,7 +66,8 @@ export class ProductEnumController extends BaseController {
   }
 
   @Get('list')
-  getProductEnumList(@Req() req: ProjRequest) {
-    return this.success(this.productService.getProductEnumList(req.projKey));
+  async getProductEnumList(@Req() req: ProjRequest) {
+    const data = await this.productService.getProductEnumList(req.projKey);
+    return this.success(data);
   }
 }

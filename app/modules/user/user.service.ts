@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { DatabaseProvider } from '@fsiaonma/elpis/nest';
+import { DatabaseProvider } from '@licheng99/lcel-framework/nest';
 import generator from 'generate-password';
 import moment from 'moment';
 import { v4 as uuidv4 } from 'uuid';

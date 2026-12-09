@@ -1,5 +1,5 @@
 import { Body, Controller, Get, Post, Res } from '@nestjs/common';
-import { BaseController, ConfigService } from '@fsiaonma/elpis/nest';
+import { BaseController, ConfigService } from '@licheng99/lcel-framework/nest';
 import { Response } from 'express';
 import * as jwt from 'jsonwebtoken';
 import { UserService } from '../user/user.service';
