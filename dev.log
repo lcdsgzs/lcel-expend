@@ -1,0 +1,89 @@
+
+> elpis-demo@1.0.0 dev
+> set "_ENV=local"&& nodemon ./server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node ./server.js`[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:24 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[exception] env.config file exception
+[32m[Nest] 75768  - [39m2026/12/06 16:38:24 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +30ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:24 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mElpisModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:24 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSkillModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:24 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAgentModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +173ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mExtendModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mStoreModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mGuardrailModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mToolModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mFallbackModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mViewModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProjectModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTraceModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMemoryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRagModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMcpModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRuntimeModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAiModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProjectController {/api/project}:[39m[38;5;3m +93ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/project, GET} route[39m[38;5;3m +4ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/project/list, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/project/model_list, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mViewController {/view}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/view/:page, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/view/:page/{*path}, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAiController {/api/ai}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ai/tool/list, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ai/agent/list, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ai/agent/graph, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ai/agent/config, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ai/trace/:runId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ai/agent/run, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/ai/agent/run/stream, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mFallbackController {/}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/*, GET} route[39m[38;5;3m +1ms[39m
+[SkillScanner] registered skills: []
+[ToolRegistry] registered tools: [ 'retrieve', 'invoke_agent' ]
+[AgentScanner] registered agents: []
+[32m[Nest] 75768  - [39m2026/12/06 16:38:25 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +5ms[39m
+Server runnin on port: 8080
+[ViewController] query: {}
+[ViewController] params: {"page":"project-list"}
+[GET /api/project/list] signature: 4a0ac097d14af771b7c9899a6abe34a6
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node ./server.js`[39m
+-- [start] env: local --
+-- [start] load middleware done --
+-- [start] load routerSchema done --
+-- [start] load controller done --
+-- [start] load service done --
+-- [start] load config done --
+-- [start] load extend done --
+-- [start] load global elpis middleware done --
+-- [start] load global business middleware done --
+-- [start] load router done --
+Server runnin on port: 8080
+node:events:497
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use 0.0.0.0:8080
+    at Server.setupListenHandle [as _listen2] (node:net:1941:16)
+    at listenInCluster (node:net:1998:12)
+    at node:net:2207:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1977:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 8080
+}
+
+Node.js v22.23.2
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m

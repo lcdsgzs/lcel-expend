@@ -1,0 +1,174 @@
+
+ [36m@licheng99/lcel-framework[39m [90mv[39m[90m1.0.6[39m[33m info [39m
+  [90m↳[39m  请等待webpack初次构建完成提示....
+
+app listening on port 9002
+assets by path [1m[32mjs/*.js[39m[22m 91.9 MiB
+  asset [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m (name: vendor) (id hint: vendor)
+  asset [1m[32mjs/common_f304160f.bundle.js[39m[22m 482 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m (name: common) (id hint: common)
+  + 17 assets
+assets by path [1m[32m../*.tpl[39m[22m 4.63 KiB
+  asset [1m[32m..\entry.project-list.tpl[39m[22m 1.19 KiB [1m[32m[emitted][39m[22m
+  asset [1m[32m..\entry.dashboard.tpl[39m[22m 1.19 KiB [1m[32m[emitted][39m[22m
+  asset [1m[32m..\entry.demo.tpl[39m[22m 1.18 KiB [1m[32m[emitted][39m[22m
+  asset [1m[32m..\entry.auth.tpl[39m[22m 1.08 KiB [1m[32m[emitted][39m[22m
+assets by path [1m[32m*.png[39m[22m 631 KiB
+  asset [1m[32mff9e0a3bcf68be80be6e961031ee0464.png[39m[22m 452 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [from: app/pages/widgets/header-container/complex-view/user-panel/asserts/avatar.png] (auxiliary name: common) (auxiliary id hint: common)
+  asset [1m[32m9a6d6e03352419f4e552837ae4cb74cd.png[39m[22m 178 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [from: ../lcel-framework/app/pages/widgets/header-container/asserts/logo.png] (auxiliary name: common) (auxiliary id hint: common)
+assets by chunk 138 KiB (auxiliary name: vendor)
+  asset [1m[32medde7c4363c6d735a4167847badeb8f8.ttf[39m[22m 138 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [from: node_modules/monaco-editor/esm/vs/base/browser/ui/codicons/codicon/codicon.ttf] (auxiliary name: vendor) (auxiliary id hint: vendor)
+  asset [1m[32md015c573070cb87a6343.js[39m[22m 544 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [from: node_modules/monaco-editor/esm/vs/editor/common/services/editorWebWorkerMain.js] (auxiliary name: vendor) (auxiliary id hint: vendor)
+Entrypoint [1mentry.dashboard[39m[22m 90.9 MiB (769 KiB) = [1m[32mjs/runtime~entry.dashboard_3803ef89.bundle.js[39m[22m 49.6 KiB [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32mjs/common_f304160f.bundle.js[39m[22m 482 KiB [1m[32mjs/entry.dashboard_cf690ebe.bundle.js[39m[22m 143 KiB 4 auxiliary assets
+Entrypoint [1mentry.auth[39m[22m 90.3 MiB (138 KiB) = [1m[32mjs/runtime~entry.auth_65b0ea5e.bundle.js[39m[22m 49.4 KiB [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32mjs/entry.auth_1e4d9ae9.bundle.js[39m[22m 24.4 KiB 2 auxiliary assets
+Entrypoint [1mentry.demo[39m[22m 91 MiB (769 KiB) = [1m[32mjs/runtime~entry.demo_e534c814.bundle.js[39m[22m 47.2 KiB [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32mjs/common_f304160f.bundle.js[39m[22m 482 KiB [1m[32mjs/entry.demo_eaed35fd.bundle.js[39m[22m 198 KiB 4 auxiliary assets
+Entrypoint [1mentry.project-list[39m[22m 90.8 MiB (769 KiB) = [1m[32mjs/runtime~entry.project-list_e559d8cf.bundle.js[39m[22m 47.2 KiB [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32mjs/common_f304160f.bundle.js[39m[22m 482 KiB [1m[32mjs/entry.project-list_d4dcdade.bundle.js[39m[22m 62.6 KiB 4 auxiliary assets
+orphan modules 2.28 MiB [1m[33m[orphan][39m[22m 952 modules
+runtime modules 240 KiB 136 modules
+javascript modules 32 MiB
+  modules by path [1m./[39m[22m 26.5 MiB 2148 modules
+  modules by path [1m../lcel-framework/[39m[22m 5.51 MiB
+    modules by path [1m../lcel-framework/node_modules/[39m[22m 5.34 MiB 1612 modules
+    modules by path [1m../lcel-framework/app/pages/[39m[22m 170 KiB 170 modules
+json modules 3.12 KiB
+  [1m../lcel-framework/node_modules/ajv/lib/refs/json-schema-draft-07.json[39m[22m 2.72 KiB [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1m../lcel-framework/node_modules/ajv/lib/refs/data.json[39m[22m 409 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+[1m./node_modules/monaco-editor/esm/vs/editor/common/services/editorWe...(truncated)[39m[22m 544 bytes (asset) 42 bytes (javascript) [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[33mWARNING[39m[22m in [1m../lcel-framework/node_modules/css-loader/lib/css-base.js[39m[22m
+[1mThere are multiple modules with names that only differ in casing.
+This can lead to [1m[31munexpected[39m[22m[1m behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* E:\vsCode_python\lcel-framework\node_modules\css-loader\lib\css-base.js
+    Used by 17 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\css-loader\index.js!E:\vsCode_python\lcel-framework\node_modules\element-plus\theme-chalk\index.css
+* e:\vsCode_python\lcel-framework\node_modules\css-loader\lib\css-base.js
+    Used by 103 module(s), i. e.
+    e:\vsCode_python\lcel-framework\node_modules\css-loader\index.js!e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\stylePostLoader.js!e:\vsCode_python\lcel-framework\node_modules\less-loader\dist\cjs.js!e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\index.js??ruleSet[1].rules[8].use[0]!e:\vsCode_python\lcel-demo\app\pages\project-list\project-list.vue?vue&type=style&index=0&id=3e231f58&lang=less&scoped=true[39m[22m
+ @ ../lcel-framework/node_modules/css-loader/index.js!../lcel-framework/node_modules/element-plus/theme-chalk/index.css 1:27-70
+ @ ../lcel-framework/node_modules/element-plus/theme-chalk/index.css 4:14-64 13:2-17:4 14:20-70
+ @ ../lcel-framework/app/pages/boot.js 5:0-44
+ @ ../lcel-framework/app/pages/dashboard/entry.dashboard.js 1:0-39 42:0-4
+
+[1m[33mWARNING[39m[22m in [1m../lcel-framework/node_modules/style-loader/addStyles.js[39m[22m
+[1mThere are multiple modules with names that only differ in casing.
+This can lead to [1m[31munexpected[39m[22m[1m behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* E:\vsCode_python\lcel-framework\node_modules\style-loader\addStyles.js
+    Used by 17 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\style-loader\index.js!E:\vsCode_python\lcel-framework\node_modules\css-loader\index.js!E:\vsCode_python\lcel-framework\node_modules\element-plus\theme-chalk\index.css
+* e:\vsCode_python\lcel-framework\node_modules\style-loader\addStyles.js
+    Used by 103 module(s), i. e.
+    e:\vsCode_python\lcel-framework\node_modules\style-loader\index.js!e:\vsCode_python\lcel-framework\node_modules\css-loader\index.js!e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\stylePostLoader.js!e:\vsCode_python\lcel-framework\node_modules\less-loader\dist\cjs.js!e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\index.js??ruleSet[1].rules[8].use[0]!e:\vsCode_python\lcel-demo\app\pages\project-list\project-list.vue?vue&type=style&index=0&id=3e231f58&lang=less&scoped=true[39m[22m
+ @ ../lcel-framework/node_modules/element-plus/theme-chalk/index.css 7:13-56
+ @ ../lcel-framework/app/pages/boot.js 5:0-44
+ @ ../lcel-framework/app/pages/dashboard/entry.dashboard.js 1:0-39 42:0-4
+
+[1m[33mWARNING[39m[22m in [1m../lcel-framework/node_modules/style-loader/fixUrls.js[39m[22m
+[1mThere are multiple modules with names that only differ in casing.
+This can lead to [1m[31munexpected[39m[22m[1m behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* E:\vsCode_python\lcel-framework\node_modules\style-loader\fixUrls.js
+    Used by 2 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\style-loader\addStyles.js
+* e:\vsCode_python\lcel-framework\node_modules\style-loader\fixUrls.js
+    Used by 2 module(s), i. e.
+    e:\vsCode_python\lcel-framework\node_modules\style-loader\addStyles.js[39m[22m
+ @ ../lcel-framework/node_modules/style-loader/addStyles.js 22:11-31
+ @ ../lcel-framework/node_modules/element-plus/theme-chalk/index.css 7:13-56
+ @ ../lcel-framework/app/pages/boot.js 5:0-44
+ @ ../lcel-framework/app/pages/dashboard/entry.dashboard.js 1:0-39 42:0-4
+
+[1m[33mWARNING[39m[22m in [1m../lcel-framework/node_modules/vue-loader/dist/exportHelper.js[39m[22m
+[1mThere are multiple modules with names that only differ in casing.
+This can lead to [1m[31munexpected[39m[22m[1m behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* E:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\exportHelper.js
+    Used by 24 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\index.js??ruleSet[1].rules[8].use[0]!E:\vsCode_python\lcel-framework\app\pages\dashboard\dashboard.vue
+* e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\exportHelper.js
+    Used by 7 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\index.js??ruleSet[1].rules[8].use[0]!e:\vsCode_python\lcel-demo\app\pages\project-list\project-list.vue[39m[22m
+ @ ../lcel-framework/app/pages/dashboard/dashboard.vue 7:0-83 8:33-48
+ @ ../lcel-framework/app/pages/dashboard/entry.dashboard.js 2:0-40 42:5-14
+
+webpack 5.105.4 compiled with [1m[33m4 warnings[39m[22m in 40076 ms
+assets by status 92.3 MiB [1m[32m[cached][39m[22m 15 assets
+assets by info 379 KiB [1m[32m[immutable][39m[22m
+  assets by info 7.76 KiB [1m[32m[hmr][39m[22m
+    assets by path [1m[32m*.js[39m[22m 7.49 KiB 8 assets
+    assets by path [1m[32m*.json[39m[22m 273 bytes 8 assets
+  assets by path [1m[32mjs/*.js[39m[22m 371 KiB
+    asset [1m[32mjs/runtime~entry.dashboard_c410a6c1.bundle.js[39m[22m 49.6 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m (name: runtime~entry.dashboard)
+    asset [1m[32mjs/runtime~entry.auth_e6f50d96.bundle.js[39m[22m 49.4 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m (name: runtime~entry.auth)
+    asset [1m[32mjs/runtime~entry.demo_94569d44.bundle.js[39m[22m 47.2 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m (name: runtime~entry.demo)
+    + 5 assets
+assets by path [1m[32m../*.tpl[39m[22m 4.63 KiB
+  asset [1m[32m..\entry.project-list.tpl[39m[22m 1.19 KiB [1m[32m[emitted][39m[22m
+  asset [1m[32m..\entry.dashboard.tpl[39m[22m 1.19 KiB [1m[32m[emitted][39m[22m
+  asset [1m[32m..\entry.demo.tpl[39m[22m 1.18 KiB [1m[32m[emitted][39m[22m
+  asset [1m[32m..\entry.auth.tpl[39m[22m 1.08 KiB [1m[32m[emitted][39m[22m
+Entrypoint [1mentry.dashboard[39m[22m 90.9 MiB (769 KiB) = [1m[32mjs/runtime~entry.dashboard_c410a6c1.bundle.js[39m[22m 49.6 KiB [1m[32mruntime~entry.dashboard.6e04051c670957398971.hot-update.js[39m[22m 866 bytes [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32mjs/common_f304160f.bundle.js[39m[22m 482 KiB [1m[32mjs/entry.dashboard_cf690ebe.bundle.js[39m[22m 143 KiB 4 auxiliary assets
+Entrypoint [1mentry.auth[39m[22m 90.3 MiB (138 KiB) = [1m[32mjs/runtime~entry.auth_e6f50d96.bundle.js[39m[22m 49.4 KiB [1m[32mruntime~entry.auth.6e04051c670957398971.hot-update.js[39m[22m 861 bytes [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32mjs/entry.auth_1e4d9ae9.bundle.js[39m[22m 24.4 KiB 2 auxiliary assets
+Entrypoint [1mentry.demo[39m[22m 91 MiB (769 KiB) = [1m[32mjs/runtime~entry.demo_94569d44.bundle.js[39m[22m 47.2 KiB [1m[32mruntime~entry.demo.6e04051c670957398971.hot-update.js[39m[22m 1.67 KiB [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32mjs/common_f304160f.bundle.js[39m[22m 482 KiB [1m[32mjs/entry.demo_eaed35fd.bundle.js[39m[22m 198 KiB 4 auxiliary assets
+Entrypoint [1mentry.project-list[39m[22m 90.8 MiB (769 KiB) = [1m[32mjs/runtime~entry.project-list_7c90f17d.bundle.js[39m[22m 47.2 KiB [1m[32mruntime~entry.project-list.6e04051c670957398971.hot-update.js[39m[22m 869 bytes [1m[32mjs/vendor_07f28e97.bundle.js[39m[22m 90.2 MiB [1m[32mjs/common_f304160f.bundle.js[39m[22m 482 KiB [1m[32mjs/entry.project-list_d4dcdade.bundle.js[39m[22m 62.6 KiB 4 auxiliary assets
+cached modules 34.3 MiB (javascript) 544 bytes (asset) [1m[32m[cached][39m[22m 4885 modules
+runtime modules 240 KiB 136 modules
+
+[1m[33mWARNING[39m[22m in [1m../lcel-framework/node_modules/css-loader/lib/css-base.js[39m[22m
+[1mThere are multiple modules with names that only differ in casing.
+This can lead to [1m[31munexpected[39m[22m[1m behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* E:\vsCode_python\lcel-framework\node_modules\css-loader\lib\css-base.js
+    Used by 17 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\css-loader\index.js!E:\vsCode_python\lcel-framework\node_modules\element-plus\theme-chalk\index.css
+* e:\vsCode_python\lcel-framework\node_modules\css-loader\lib\css-base.js
+    Used by 103 module(s), i. e.
+    e:\vsCode_python\lcel-framework\node_modules\css-loader\index.js!e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\stylePostLoader.js!e:\vsCode_python\lcel-framework\node_modules\less-loader\dist\cjs.js!e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\index.js??ruleSet[1].rules[8].use[0]!e:\vsCode_python\lcel-demo\app\pages\auth\complex-view\login\login.vue?vue&type=style&index=0&id=9248d874&lang=less&scoped=true[39m[22m
+ @ ../lcel-framework/node_modules/css-loader/index.js!../lcel-framework/node_modules/element-plus/theme-chalk/index.css 1:27-70
+ @ ../lcel-framework/node_modules/element-plus/theme-chalk/index.css 4:14-64 13:2-17:4 14:20-70
+ @ ../lcel-framework/app/pages/boot.js 5:0-44
+ @ ../lcel-framework/app/pages/dashboard/entry.dashboard.js 1:0-39 42:0-4
+
+[1m[33mWARNING[39m[22m in [1m../lcel-framework/node_modules/style-loader/addStyles.js[39m[22m
+[1mThere are multiple modules with names that only differ in casing.
+This can lead to [1m[31munexpected[39m[22m[1m behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* E:\vsCode_python\lcel-framework\node_modules\style-loader\addStyles.js
+    Used by 17 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\style-loader\index.js!E:\vsCode_python\lcel-framework\node_modules\css-loader\index.js!E:\vsCode_python\lcel-framework\node_modules\element-plus\theme-chalk\index.css
+* e:\vsCode_python\lcel-framework\node_modules\style-loader\addStyles.js
+    Used by 103 module(s), i. e.
+    e:\vsCode_python\lcel-framework\node_modules\style-loader\index.js!e:\vsCode_python\lcel-framework\node_modules\css-loader\index.js!e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\stylePostLoader.js!e:\vsCode_python\lcel-framework\node_modules\less-loader\dist\cjs.js!e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\index.js??ruleSet[1].rules[8].use[0]!e:\vsCode_python\lcel-demo\app\pages\auth\complex-view\login\login.vue?vue&type=style&index=0&id=9248d874&lang=less&scoped=true[39m[22m
+ @ ../lcel-framework/node_modules/element-plus/theme-chalk/index.css 7:13-56
+ @ ../lcel-framework/app/pages/boot.js 5:0-44
+ @ ../lcel-framework/app/pages/dashboard/entry.dashboard.js 1:0-39 42:0-4
+
+[1m[33mWARNING[39m[22m in [1m../lcel-framework/node_modules/style-loader/fixUrls.js[39m[22m
+[1mThere are multiple modules with names that only differ in casing.
+This can lead to [1m[31munexpected[39m[22m[1m behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* E:\vsCode_python\lcel-framework\node_modules\style-loader\fixUrls.js
+    Used by 2 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\style-loader\addStyles.js
+* e:\vsCode_python\lcel-framework\node_modules\style-loader\fixUrls.js
+    Used by 2 module(s), i. e.
+    e:\vsCode_python\lcel-framework\node_modules\style-loader\addStyles.js[39m[22m
+ @ ../lcel-framework/node_modules/style-loader/addStyles.js 22:11-31
+ @ ../lcel-framework/node_modules/element-plus/theme-chalk/index.css 7:13-56
+ @ ../lcel-framework/app/pages/boot.js 5:0-44
+ @ ../lcel-framework/app/pages/dashboard/entry.dashboard.js 1:0-39 42:0-4
+
+[1m[33mWARNING[39m[22m in [1m../lcel-framework/node_modules/vue-loader/dist/exportHelper.js[39m[22m
+[1mThere are multiple modules with names that only differ in casing.
+This can lead to [1m[31munexpected[39m[22m[1m behavior when compiling on a filesystem with other case-semantic.
+Use equal casing. Compare these module identifiers:
+* E:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\exportHelper.js
+    Used by 24 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\index.js??ruleSet[1].rules[8].use[0]!E:\vsCode_python\lcel-framework\app\pages\dashboard\dashboard.vue
+* e:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\exportHelper.js
+    Used by 7 module(s), i. e.
+    E:\vsCode_python\lcel-framework\node_modules\vue-loader\dist\index.js??ruleSet[1].rules[8].use[0]!e:\vsCode_python\lcel-demo\app\pages\auth\auth.vue[39m[22m
+ @ ../lcel-framework/app/pages/dashboard/dashboard.vue 7:0-83 8:33-48
+ @ ../lcel-framework/app/pages/dashboard/entry.dashboard.js 2:0-40 42:5-14
+
+webpack 5.105.4 compiled with [1m[33m4 warnings[39m[22m in 1476 ms

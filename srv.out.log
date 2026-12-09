@@ -1,0 +1,30 @@
+-- [start] env: local --
+-- [start] load middleware done --
+-- [start] load routerSchema done --
+-- [start] load controller done --
+-- [start] load service done --
+-- [start] load config done --
+-- [start] load extend done --
+-- [start] load global elpis middleware done --
+-- [start] load global business middleware done --
+-- [start] load router done --
+Server runnin on port: 8080
+[ViewController] query: {}
+[ViewController] params: undefined
+[ViewController] query: {}
+[ViewController] params: undefined
+[POST /api/auth/login] signature: b4fbb2086c45dc394683ac0b2ed0a86f
+[POST /api/auth/login] body: {"username":"admin","password":"123456"}
+[POST /api/auth/login] query: {}
+[POST /api/auth/login] params: undefined
+[POST /api/auth/login] headers: {"content-type":"application/json","s_t":"1796557616887","s_sign":"b4fbb2086c45dc394683ac0b2ed0a86f","proj_key":"","content-length":"40","host":"127.0.0.1:8080","connection":"keep-alive"}
+[GET /api/project/list] signature: 18dc0c24e4477cc4a13c6b3ebe7e2dcb
+[GET /api/project/list] body: {}
+[GET /api/project/list] query: {}
+[GET /api/project/list] params: undefined
+[GET /api/project/list] headers: {"content-type":"application/json","s_t":"1796557617371","s_sign":"18dc0c24e4477cc4a13c6b3ebe7e2dcb","proj_key":"","cookie":"token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJhZG1pbjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxIiwiaWF0IjoxNzk2NTU3NjE3LCJleHAiOjE3OTY2NDQwMTd9.uHQSzY88863AzZ068rR97d8sujji_vsqNP4a-36VAYY","host":"127.0.0.1:8080","connection":"keep-alive"}
+[GET /api/proj/product/list] signature: 646691f0f7b945f540505f2554fa056e
+[GET /api/proj/product/list] body: {}
+[GET /api/proj/product/list] query: {"page":"1","size":"10"}
+[GET /api/proj/product/list] params: undefined
+[GET /api/proj/product/list] headers: {"content-type":"application/json","s_t":"1796557617405","s_sign":"646691f0f7b945f540505f2554fa056e","proj_key":"taobao","cookie":"token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJhZG1pbjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxIiwiaWF0IjoxNzk2NTU3NjE3LCJleHAiOjE3OTY2NDQwMTd9.uHQSzY88863AzZ068rR97d8sujji_vsqNP4a-36VAYY","host":"127.0.0.1:8080","connection":"keep-alive"}
